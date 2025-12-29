@@ -1,0 +1,22 @@
+{
+  "name": "janna",
+  "displayName": "Janna",
+  "publisher": "dmyko",
+  "description": "",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.107.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Janna",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Janna-color-theme.json"
+      }
+    ]
+  }
+}
